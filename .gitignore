@@ -1,0 +1,8 @@
+node_modules/
+public/app.js
+.env*
+page*.png
+submission.*
+*.zip
+.data/
+

@@ -1,0 +1,45 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f5f6fa;color:#19233e;font:15px system-ui,sans-serif}
+header,section,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{background:#152342;color:white;padding:18px max(5%,(100% - 1040px)/2);font-size:21px}
+header small{color:#c0cce5}
+i{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;background:#eaeaff;color:#5344ce;font:bold 19px system-ui}
+header i{color:#172445;background:#a4f3cf;margin-right:6px}
+main{width:min(90%,1040px);margin:40px auto}
+h1{font-size:clamp(24px,4vw,36px);letter-spacing:-1px}
+button,input,select{border:1px solid #dce1ed;border-radius:9px;color:inherit;background:white;padding:11px 14px;font:inherit}
+button{cursor:pointer;font-weight:600}
+button:hover{background:#eeedff}
+button:disabled{opacity:.55}
+.primary,button[aria-pressed=true]{background:#5144ce;color:white;border-color:transparent}
+.primary:hover{background:#4036aa}
+nav{display:grid;grid-template-columns:repeat(5,1fr);margin:10px 0 30px}
+nav button{text-align:left;padding:17px}
+strong{display:block;font-size:28px;margin-top:9px}
+article,dialog{background:white;border:1px solid #dfe3ed;border-radius:16px;box-shadow:0 6px 24px #20355a08}
+article section,.row{padding:19px 24px}
+.row{display:grid;grid-template-columns:40px 1fr 16% 18% auto;border-top:1px solid #eee;overflow-wrap:anywhere}
+small,time{display:block;color:#647089;font-size:14px}
+.row small{margin-top:4px}
+.row button{border:0;color:#5144ce;font-size:14px;padding:9px}
+.row button+button,[role=alert]{color:#ad3143}
+span{background:#edefF5;color:#515970;padding:6px 12px;border-radius:30px;width:fit-content;font-size:13px;font-weight:600}
+.Applied{background:#e4eeff;color:#2654a7}
+.Interview{background:#fff0cf;color:#885000}
+.Offer{background:#d6f8e7;color:#116144}
+p{text-align:center;padding:30px 10px}
+dialog{width:min(430px,95%);padding:28px;color:inherit}
+dialog::backdrop{background:#11193988}
+label{display:block;text-transform:capitalize;margin:18px 0}
+label input,select{display:block;width:100%;margin-top:6px}
+form button{margin-right:6px}
+@media(max-width:720px){
+nav{grid-template-columns:repeat(3,1fr);gap:6px}
+nav button{padding:9px;font-size:13px}
+main{margin:16px auto}
+section{flex-wrap:wrap}
+.row{grid-template-columns:1fr auto;padding:14px}
+.row i{display:none}
+article input{width:100%;min-width:0}
+header small{font-size:12px}
+}
