@@ -37,7 +37,7 @@ try {
   await row.waitFor()
   assert.equal(await page.locator('.row').count(),1)
   page.on('dialog', d=>d.accept())
-  await row.getByText('Delete').click()
+  await row.getByRole('button',{name:'Delete'}).click()
   await page.getByText('No matching applications.').waitFor()
   console.log('Browser workflow passed')
 } finally {
@@ -46,4 +46,5 @@ try {
   await client.close()
   await db.stop()
 }
+
 
