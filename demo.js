@@ -22,7 +22,7 @@ try {
   ]) await page.request.post(url+'/api/jobs',{data:{company,role,status,date:'2026-12-'+day}})
   await page.goto(url)
   await page.getByText('Orbit Studio').waitFor()
-  await page.screenshot({path:'preview.png'})
+  await page.screenshot({path:'preview.png',animations:'disabled'})
   await page.getByText('Add application',{exact:false}).click()
   await page.getByLabel('company').fill('Example')
   await page.getByLabel('role').fill('Designer')
